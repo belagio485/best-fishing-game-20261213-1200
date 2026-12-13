@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide &amp; Tackle — Cast far, read the bite, land the legend</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="960" height="540"></canvas>
+  <div id="hud">
+    <div class="hud-row" id="hud-top">
+      <span id="hud-day">Day 1</span>
+      <span id="hud-time">06:00</span>
+      <span id="hud-weather">Sunny</span>
+      <span id="hud-spot">Old Pier</span>
+      <span id="hud-coins">Coins: 25</span>
+      <span id="hud-catches">Catches: 0</span>
+      <span id="hud-total">Day worth: $0</span>
+    </div>
+    <div id="power-wrap" class="hidden"><div id="power-label">CAST POWER</div><div id="power-bar"><div id="power-fill"></div><div id="power-marker"></div></div></div>
+    <div id="tension-wrap" class="hidden"><div id="tension-label">LINE TENSION</div><div id="tension-bar"><div id="tension-fill"></div></div><div id="distance-label">Fish: 18m</div></div>
+    <div id="bite-flash" class="hidden">! BITE !</div>
+    <div id="hint">SPACE / CLICK to cast</div>
+  </div>
+  <div id="log-panel">
+    <div class="panel-title">Catch Log</div>
+    <div id="log-list"><div class="log-empty">No catches yet — the water is waiting.</div></div>
+  </div>
+  <div id="catch-banner" class="hidden">
+    <div id="catch-title">CAUGHT!</div>
+    <div id="catch-name">Golden Koi</div>
+    <div id="catch-detail">4.2 kg &middot; $38</div>
+    <button id="catch-ok">Keep fishing</button>
+  </div>
+  <div id="shop-panel" class="hidden">
+    <div class="panel-title">Tackle Shop — Day worth: <span id="shop-total">$0</span></div>
+    <div id="shop-list"></div>
+    <button id="shop-close">Close shop (S)</button>
+  </div>
+  <div id="dayend-panel" class="hidden">
+    <div class="panel-title">Day <span id="dayend-num">1</span> over</div>
+    <div id="dayend-summary"></div>
+    <button id="dayend-next">Start Day 2</button>
+  </div>
+  <div id="title-card">
+    <div id="game-title">TIDE &amp; TACKLE</div>
+    <div id="game-sub">Cast far, read the bite, land the legend — 24 species, 4 spots, 6 rods, 6 baits</div>
+    <button id="start-btn">Start fishing</button>
+  </div>
+</div>
+<script src="js/fish.js"></script>
+<script src="js/gear.js"></script>
+<script src="js/world.js"></script>
+<script src="js/render.js"></script>
+<script src="js/game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
